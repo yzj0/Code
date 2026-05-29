@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>文档博客示例</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand">文档博客</a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="#home">首页</a>
+        <a href="#blog">博客</a>
+        <a href="#docs">文档</a>
+        <a href="#about">关于</a>
+        <a href="#contact">联系</a>
+      </nav>
+      <button class="menu-toggle" aria-label="展开菜单">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <p class="eyebrow">博客与文档管理</p>
+        <h1>将内容变成博客与文档站点</h1>
+        <p>本站点保留原始内容，并新增博客文章与本地文档上传功能，方便你在浏览器中直接查看文档。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#blog">查看文章</a>
+          <a class="btn btn-secondary" href="#docs">上传文档</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="blog" class="section blog-section">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">博客与知识库</p>
+          <h2>精选文章</h2>
+          <p>这里展示了站点中的示例文章，你也可以将文档上传到本地浏览器存储并随时查看。</p>
+        </div>
+        <div id="postsGrid" class="posts-grid"></div>
+      </div>
+    </section>
+
+    <section id="docs" class="section docs-section">
+      <div class="container docs-grid">
+        <div class="docs-info">
+          <div class="section-header">
+            <p class="eyebrow">文档中心</p>
+            <h2>上传并预览文档</h2>
+            <p>支持 Markdown、文本、HTML、JSON 文件。已上传文档会保留在浏览器本地存储中。</p>
+          </div>
+          <button class="btn btn-primary" id="openFileInput">上传文档</button>
+          <input id="docUpload" type="file" accept=".md,.markdown,.txt,.html,.json" hidden />
+          <p class="muted-note">文件不会发送到服务器，仅保存在本地浏览器中。</p>
+        </div>
+
+        <div class="doc-panel">
+          <div class="doc-list-card">
+            <h3>已保存文档</h3>
+            <ul id="savedDocsList" class="saved-docs-list"></ul>
+          </div>
+          <article id="docPreview" class="doc-preview">
+            <h3>文档预览</h3>
+            <p class="muted-note">选择上传的文档后，这里将显示内容。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about-section">
+      <div class="container about-grid">
+        <div>
+          <h2>关于这个站点</h2>
+          <p>我们保留了原始示例站点的介绍内容，并将其包装成一个博客与文档查看平台。</p>
+          <p>你可以在首页通过文章卡片阅读演示内容，也可以上传自己的文档文件进行本地预览。</p>
+        </div>
+        <div class="about-cards">
+          <div class="about-card">
+            <h3>模块化设计</h3>
+            <p>页面结构、样式和交互逻辑分离，便于扩展博客、文档库和社交功能。</p>
+          </div>
+          <div class="about-card">
+            <h3>本地存储</h3>
+            <p>上传文档会保存在浏览器本地存储中，刷新页面后仍能继续查看已保存文档。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact-panel">
+          <div>
+            <h2>联系作者</h2>
+            <p>如需扩展此模板或添加更多内容，请通过下方表单发送留言。</p>
+          </div>
+          <form id="contactForm" class="contact-form" novalidate>
+            <label>
+              姓名
+              <input type="text" id="name" name="name" placeholder="请输入您的姓名" required />
+            </label>
+            <label>
+              邮箱
+              <input type="email" id="email" name="email" placeholder="请输入您的邮箱" required />
+            </label>
+            <label>
+              留言
+              <textarea id="message" name="message" rows="5" placeholder="您的留言内容" required></textarea>
+            </label>
+            <button class="btn btn-secondary" type="submit">发送消息</button>
+            <p id="formMessage" class="form-message" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 文档博客 示例。欢迎使用此模板上传和查看本地文档。</p>
+      <p>静态演示 · HTML / CSS / JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
